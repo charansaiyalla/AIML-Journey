@@ -3,26 +3,9 @@
 My complete journey through Artificial Intelligence and Machine Learning.
 
 ## Learning Roadmap
-
+- [x] Python
 - [x] NumPy
-- [ ] Pandas
-- [ ] Data Cleaning
-- [ ] Exploratory Data Analysis
-- [ ] Data Visualization
-- [ ] SQL for AI
-- [ ] Machine Learning
-- [ ] Advanced Machine Learning
-- [ ] Deep Learning
-- [ ] Computer Vision
-- [ ] NLP
-- [ ] Transformers
-- [ ] Generative AI
-- [ ] Embeddings & Vector Databases
-- [ ] RAG
-- [ ] AI Agents
-- [ ] Reinforcement Learning
-- [ ] MLOps
-- [ ] AI Security
+- [x] Pandas
 
 ## Projects
 
